@@ -1,2 +1,2 @@
 # C-programs
-It holds my all C programs.
+It holds all C programs.
